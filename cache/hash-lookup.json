@@ -4836,6 +4836,13 @@
     "file_name": "LogAutoFlush.dll",
     "file_size": 6144
   },
+  "ff30b8826ab9a30028e1153b29f6ed3b50cacfc0a5e2d83546c7c892dfaa0ff6": {
+    "mod_name": "NoClickNotif",
+    "version": "1.0.0",
+    "download_url": "https://github.com/XDelta/NoClickNotif/releases/download/1.0.0/NoClickNotif.dll",
+    "file_name": "NoClickNotif.dll",
+    "file_size": 5632
+  },
   "0224a647afe872f9f91acab4fcb9f7d0535efe9bb11678198aec023904169961": {
     "mod_name": "NoSlotEnabled",
     "version": "1.0.0",
