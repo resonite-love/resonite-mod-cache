@@ -4192,6 +4192,13 @@
     "file_name": "WikiIntegration.dll",
     "file_size": 9728
   },
+  "779e0cd0f94610d690b36552cf7e0f15da53be40781fa468df744c4186cd39a2": {
+    "mod_name": "ResoniteModularSearch",
+    "version": "v1.3.0-2026.12.11.348",
+    "download_url": "https://github.com/mpmxyz/ResoniteModularSearch/releases/download/v1.3.0-2026.12.11.348/ResoniteModularSearch.dll",
+    "file_name": "ResoniteModularSearch.dll",
+    "file_size": 140288
+  },
   "3540fc18822e62446d2472f007204d276b969effc5f1b0136966379fbea55bb4": {
     "mod_name": "ResoniteModularSearch",
     "version": "v1.3.0-2026.12.10.1382",
@@ -4750,6 +4757,13 @@
     "version": "1.0.0",
     "download_url": "https://github.com/XDelta/ContextMenuControl/releases/download/1.0.0/ContextMenuControl.dll",
     "file_name": "ContextMenuControl.dll",
+    "file_size": 8704
+  },
+  "244136a165dde4144b29cec88f6c89147315486ffa2099b1718efa6afbe39305": {
+    "mod_name": "CustomizableCursors",
+    "version": "1.0.0",
+    "download_url": "https://github.com/XDelta/CustomizableCursors/releases/download/1.0.0/CustomizableCursors.dll",
+    "file_name": "CustomizableCursors.dll",
     "file_size": 8704
   },
   "b5cd3da42f98136104e5300107d263ffc13ef8a85ed9c31a63c6c2642c06ca3e": {
