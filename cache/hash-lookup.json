@@ -1938,6 +1938,13 @@
     "file_name": "ResoniteMetricsCounter.dll",
     "file_size": 25088
   },
+  "ae276832ebb3e610b508543ca2df686f2c1375358347f87d058b37a14a60c6f7": {
+    "mod_name": "ResoniteModLoader",
+    "version": "5.0.6",
+    "download_url": "https://github.com/resonite-modding-group/ResoniteModLoader/releases/download/5.0.6/0Harmony.dll",
+    "file_name": "0Harmony.dll",
+    "file_size": 2050560
+  },
   "7f75d6da67c5e98f2187f87e06d7b8e52d0d88a722f715fb1ef12191a1e68843": {
     "mod_name": "ResoniteModLoader",
     "version": "5.0.5",
